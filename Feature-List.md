@@ -29,4 +29,13 @@
 * Users can see other user's check-ins for a particular poutine dish.
 * Users are able to see view a list of top rated poutine dishes.
 
+## Hosting on Heroku
+* Production version hosted on Heroku.
+
+## Bonus
+* Add Badges for users to earn when they eat lots of poutine
+* Add Search features so users can quickly find good options
+* Add Google Maps so users can view stores/poutine dishes near them
+* Add AWS Upload for images
+* Add friendships so users can see what/where their friends are eating
 
