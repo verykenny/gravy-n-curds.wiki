@@ -11,7 +11,7 @@
 
 
 ## Account Management
-* As a logged in user, I want to be able to view my profile page so that I can get an overview of my check-ins and comments.
+* As a logged in user, I want to be able to view my profile page with my recent check-ins so that I can keep track of what I've tried and what I thought of it.
 
 * As a logged in user, I want to be able to edit my comments on a particular check-in.
 
