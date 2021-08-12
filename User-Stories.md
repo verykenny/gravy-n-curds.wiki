@@ -23,15 +23,15 @@
 
 * As a user, I want to be able to view all the poutine options so that I can find a good one to try.
 
-* As a user, I want to be able to view all the stores that have poutine dishes.
-
 * As a user, I want to see a list of highly rated poutine options.
+
+* As a user, I want to be able to view all the stores that have poutine dishes.
 
 * As a user, I want to see a list of highly rated stores that have poutine dishes.
 
 * As a user, I want to be a able to see a list of all the poutine dishes that a store has.
 
-* As a user, I want to be able to see a list of recent check-ins so I can see where people are eating poutine right now.
+* As a user, I want to be able to see a list of recent check-ins so I can see where/what people are eating poutine right now.
 
 
 
