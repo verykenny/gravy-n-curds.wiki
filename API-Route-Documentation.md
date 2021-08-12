@@ -45,11 +45,11 @@ Update a poutine dish
 Remove a poutine dish
 
 # Check-ins
-* `GET /api/checkins/users/:userId`
-Get checkins for a user
-* `POST /api/poutines/:poutineId/checkins`
+* `GET /api/users/:userId/check-in`
+Get check-ins for a user
+* `POST /api/poutines/:poutineId/users/:userId/checkins`
 Create a check-in for a poutine dish
 * `PUT /api/checkins/:checkinId`
 Update a check-in
 * `DELETE /api/checkins/:checkinId`
-Remove a checkin
+Remove a check-in
