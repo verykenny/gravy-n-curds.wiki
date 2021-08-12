@@ -10,7 +10,7 @@
 
 
 
-# Account Management
+## Account Management
 * As a logged in user, I want to be able to view my profile page so that I can get an overview of my check-ins and comments.
 
 * As a logged in user, I want to be able to edit my comments on a particular check-in.
@@ -19,7 +19,7 @@
 
 
 
-# Search
+## Search
 
 * As a user, I want to be able to view all the poutine options so that I can find a good one to try.
 
@@ -29,7 +29,7 @@
 
 
 
-# Check In / Review
+## Check In / Review
 
 * As a logged in user, I want to be able to check-in at a restaurant so people will know I was there.
 
@@ -38,7 +38,7 @@
 * As a logged in user, I want the option to leave a rating on a poutine dish I have had when I check in so that I can quickly let other people know what I thought about the dish.
 
 
-# Store Management
+## Store Management
 
 * As a logged in user, I want to be able to add my store to the site so that I can manage it and have it listed on gravy-n-curds.
 
