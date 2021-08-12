@@ -9,9 +9,10 @@
 * Logged in users are directed to the last page they were on when prompted to login.
 * Logged out users are directed the home page.
 
-## Profile
-* Logged in users can view their recent check-ins.
-* Logged in users can edit/delete their check-ins.
+## Poutine Dishes
+* Users are able to view top-rated poutine dishes.
+* Users can see other user's check-ins for a particular poutine dish.
+* Users are able to see view a list of top rated poutine dishes.
 
 ## Stores
 * Logged in users can add their store to the site and manage it.
@@ -19,15 +20,18 @@
 * Users are able to view stores.
 * Users are able to see a list of poutine dishes that a store serves.
 
-## Check-ins
+## Check-ins/Reviews
 * Logged in users can check-in at a store where they are eating poutine.
 * When users check-in, they can rate and leave comments on the poutine dish they had.
-* Users can view recent check-ins.
 
-## Poutines
-* Users are able to view top-rated poutine dishes.
-* Users can see other user's check-ins for a particular poutine dish.
-* Users are able to see view a list of top rated poutine dishes.
+## Review Feed
+* Users can view recent check-ins and reviews.
+
+## Profile
+* Logged in users can view their recent check-ins.
+* Logged in users can edit/delete their check-ins.
+
+
 
 ## Hosting on Heroku
 * Production version hosted on Heroku.
