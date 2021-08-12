@@ -1,5 +1,5 @@
-# User Routes
-## Session Routes
+# API Routes
+## User Session Routes
 * `GET /api/session`
 Restore the user session
 
@@ -24,7 +24,7 @@ Add XSRF-TOKEN in development
 * `GET /api`
 Add XSRF-TOKEN in production and serve front-end asset (index.html)
 
-# Stores
+## Stores
 * `GET /api/stores` 
 Retrieve list of all stores
 
@@ -37,7 +37,7 @@ Update a store
 * `DELETE /api/stores/:storeId`
 Remove a store
 
-# Poutine
+## Poutine
 * `GET /api/poutine`
 Retrieve list of all poutine
 
@@ -50,7 +50,7 @@ Update a poutine dish
 * `DELETE /api/poutine/:poutineId`
 Remove a poutine dish
 
-# Check-ins
+## Check-ins
 * `GET /api/users/:userId/check-in`
 Get check-ins for a user
 
