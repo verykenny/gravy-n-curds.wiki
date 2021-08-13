@@ -47,6 +47,9 @@ Retrieve list of all poutine
 * `GET /api/poutine/:poutineId`
 Retrieve a specific poutine
 
+* `GET /api/stores/:storeId/poutine`
+Retrieve all poutine for a specific store
+
 * `POST /api/poutine`
 Add a new poutine dish
 
@@ -62,6 +65,9 @@ Get check-ins for a user
 
 * `GET /api/checkins/:checkinId`
 Get a specific checkin
+
+* `GET /api/poutines/:poutineId/checkins`
+Get a checkins for a poutine dish
 
 * `POST /api/poutines/:poutineId/users/:userId/checkins`
 Create a check-in for a poutine dish
