@@ -28,6 +28,9 @@ Add XSRF-TOKEN in production and serve front-end asset (index.html)
 * `GET /api/stores` 
 Retrieve list of all stores
 
+* `GET /api/stores/:storeId` 
+Retrieve list of all stores
+
 * `POST /api/stores`
 Add a new store
 
@@ -40,6 +43,9 @@ Remove a store
 ## Poutine
 * `GET /api/poutine`
 Retrieve list of all poutine
+
+* `GET /api/poutine/:poutineId`
+Retrieve a specific poutine
 
 * `POST /api/poutine`
 Add a new poutine dish
