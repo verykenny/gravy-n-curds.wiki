@@ -45,7 +45,7 @@ Retrieve list of all poutine
 * `GET /api/stores/:storeId/poutine`
 Retrieve all poutine for a specific store
 
-* `POST /api/poutine`
+* `POST /api/stores/:storeId/poutine`
 Add a new poutine dish
 
 * `PUT /api/poutine/:poutineId`
