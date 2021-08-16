@@ -57,10 +57,13 @@ Remove a poutine dish
 
 ## Check-ins
 * `GET /api/checkins`
-Get check-ins for logged in user
+Get all check-ins
+
+* `GET /api/users/:userId/checkins`
+Get all check-ins for a user
 
 * `GET /api/poutines/:poutineId/checkins`
-Get a checkins for a poutine dish
+Get all checkins for a poutine dish
 
 * `POST /api/poutines/:poutineId/checkins`
 Create a check-in for a poutine dish
