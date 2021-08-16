@@ -62,7 +62,7 @@ Get check-ins for a user
 * `GET /api/poutines/:poutineId/checkins`
 Get a checkins for a poutine dish
 
-* `POST /api/poutines/:poutineId/users/:userId/checkins`
+* `POST /api/poutines/:poutineId/checkins`
 Create a check-in for a poutine dish
 
 * `PUT /api/checkins/:checkinId`
