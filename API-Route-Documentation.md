@@ -56,7 +56,7 @@ Remove a poutine dish
 
 
 ## Check-ins
-* `GET /api/users/:userId/check-in`
+* `GET /api/users/:userId/checkin`
 Get check-ins for a user
 
 * `GET /api/poutines/:poutineId/checkins`
