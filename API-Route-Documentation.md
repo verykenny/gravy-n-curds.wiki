@@ -42,10 +42,10 @@ Remove a store
 * `GET /api/poutine`
 Retrieve list of all poutine
 
-* `GET /api/stores/:storeId/poutine`
+* `GET /api/stores/:storeId/poutines`
 Retrieve all poutine for a specific store
 
-* `POST /api/stores/:storeId/poutine`
+* `POST /api/stores/:storeId/poutines`
 Add a new poutine dish
 
 * `PUT /api/poutine/:poutineId`
