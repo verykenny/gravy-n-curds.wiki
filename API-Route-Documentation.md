@@ -13,6 +13,9 @@ User log out
 * `POST /api/users`
 User sign up
 
+* `GET /api/users/:userId/checkins`
+Get all check-ins for a user
+
 
 ## XSRF-TOKEN
 ### Development
@@ -23,6 +26,7 @@ Add XSRF-TOKEN in development
 ### Production
 * `GET /api`
 Add XSRF-TOKEN in production and serve front-end asset (index.html)
+
 
 ## Stores
 * `GET /api/stores` 
@@ -37,36 +41,33 @@ Update a store
 * `DELETE /api/stores/:storeId`
 Remove a store
 
-
-## Poutine
-* `GET /api/poutine`
-Retrieve list of all poutine
-
 * `GET /api/stores/:storeId/poutines`
 Retrieve all poutine for a specific store
 
 * `POST /api/stores/:storeId/poutines`
 Add a new poutine dish
 
-* `PUT /api/poutine/:poutineId`
+
+## Poutine
+* `GET /api/poutine`
+Retrieve list of all poutine
+
+* `PUT /api/poutines/:poutineId`
 Update a poutine dish
 
-* `DELETE /api/poutine/:poutineId`
+* `DELETE /api/poutines/:poutineId`
 Remove a poutine dish
-
-
-## Check-ins
-* `GET /api/checkins`
-Get all check-ins
-
-* `GET /api/users/:userId/checkins`
-Get all check-ins for a user
 
 * `GET /api/poutines/:poutineId/checkins`
 Get all checkins for a poutine dish
 
 * `POST /api/poutines/:poutineId/checkins`
 Create a check-in for a poutine dish
+
+
+## Check-ins
+* `GET /api/checkins`
+Get all check-ins
 
 * `PUT /api/checkins/:checkinId`
 Update a check-in
