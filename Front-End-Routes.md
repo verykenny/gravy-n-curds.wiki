@@ -19,11 +19,11 @@ View recent check-ins
 View top rated poutine
 
 ## Poutine
-* `/poutine/:poutineId`
+* `/poutines/:poutineId`
 View a poutine dish with associated check-ins
-* `/stores/:storeId/poutine/create`
+* `/stores/:storeId/poutines/create`
 Form to add a poutine dish
-* `/poutine/poutineId/edit`
+* `/poutines/poutineId/edit`
 Form to edit a poutine dish
 
 ## Stores/Restaurants
